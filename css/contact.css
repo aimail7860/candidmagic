@@ -1,0 +1,389 @@
+/* ========================================
+   CANDID MAGIC - Contact Page Styles
+   ======================================== */
+
+/* Contact Header */
+.contact-header {
+  padding-top: 150px;
+  padding-bottom: 80px;
+  background: linear-gradient(135deg, var(--charcoal) 0%, var(--charcoal-light) 100%);
+  text-align: center;
+}
+
+.contact-header h1 {
+  color: var(--white);
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.contact-header p {
+  color: var(--champagne);
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Contact Content */
+.contact-content {
+  padding: 4rem 0;
+  background-color: var(--ivory);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Contact Info */
+.contact-info {
+  padding: 2rem;
+}
+
+.contact-info h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.contact-info > p {
+  color: var(--charcoal-light);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.contact-details {
+  margin-bottom: 2rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.contact-icon {
+  width: 50px;
+  height: 50px;
+  background-color: var(--rose-gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-icon svg {
+  width: 24px;
+  height: 24px;
+  fill: var(--white);
+}
+
+.contact-text h4 {
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+  color: var(--charcoal);
+}
+
+.contact-text p {
+  color: var(--charcoal-light);
+  font-size: 0.95rem;
+}
+
+.contact-social {
+  margin-top: 2rem;
+}
+
+.contact-social h4 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: var(--charcoal);
+}
+
+.social-links-horizontal {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-links-horizontal a {
+  width: 45px;
+  height: 45px;
+  background-color: var(--white);
+  border: 1px solid var(--champagne-dark);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition-fast);
+}
+
+.social-links-horizontal a:hover {
+  background-color: var(--rose-gold);
+  border-color: var(--rose-gold);
+}
+
+.social-links-horizontal svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--charcoal);
+}
+
+.social-links-horizontal a:hover svg {
+  fill: var(--white);
+}
+
+/* Availability Card */
+.availability-card {
+  background-color: var(--white);
+  padding: 2rem;
+  border-radius: 5px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  margin-top: 2rem;
+}
+
+.availability-card h4 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: var(--charcoal);
+}
+
+.availability-calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.calendar-day {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  border-radius: 3px;
+  background-color: var(--ivory);
+  color: var(--charcoal);
+}
+
+.calendar-day.header {
+  background-color: var(--charcoal);
+  color: var(--white);
+  font-weight: 600;
+}
+
+.calendar-day.available {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.calendar-day.booked {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.calendar-day.pending {
+  background-color: var(--champagne);
+  color: var(--charcoal);
+}
+
+.availability-legend {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.legend-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.legend-dot.available {
+  background-color: #d4edda;
+}
+
+.legend-dot.booked {
+  background-color: #f8d7da;
+}
+
+.legend-dot.pending {
+  background-color: var(--champagne);
+}
+
+/* Contact Form */
+.contact-form-container {
+  background-color: var(--white);
+  padding: 3rem;
+  border-radius: 5px;
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.08);
+}
+
+.contact-form-container h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.contact-form-container > p {
+  color: var(--charcoal-light);
+  margin-bottom: 2rem;
+}
+
+.form-success {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 1rem;
+  border-radius: 3px;
+  margin-bottom: 1.5rem;
+  display: none;
+}
+
+.form-success.show {
+  display: block;
+}
+
+/* Map Section */
+.map-section {
+  padding: 0 0 4rem;
+  background-color: var(--ivory);
+}
+
+.map-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 400px;
+  background-color: var(--champagne);
+  border-radius: 5px;
+  overflow: hidden;
+  position: relative;
+}
+
+.map-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--champagne) 0%, var(--champagne-dark) 100%);
+}
+
+.map-placeholder svg {
+  width: 60px;
+  height: 60px;
+  fill: var(--rose-gold);
+  margin-bottom: 1rem;
+}
+
+.map-placeholder p {
+  color: var(--charcoal);
+  font-size: 1.1rem;
+}
+
+/* Working Hours */
+.working-hours {
+  background-color: var(--white);
+  padding: 2rem;
+  border-radius: 5px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  margin-top: 2rem;
+}
+
+.working-hours h4 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: var(--charcoal);
+}
+
+.hours-list {
+  list-style: none;
+}
+
+.hours-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--champagne);
+  font-size: 0.95rem;
+}
+
+.hours-list li:last-child {
+  border-bottom: none;
+}
+
+.hours-list span:first-child {
+  color: var(--charcoal);
+}
+
+.hours-list span:last-child {
+  color: var(--charcoal-light);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .contact-grid {
+    gap: 3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-header {
+    padding-top: 120px;
+  }
+  
+  .contact-header h1 {
+    font-size: 2.5rem;
+  }
+  
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .contact-form-container {
+    padding: 2rem;
+  }
+  
+  .availability-calendar {
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.3rem;
+  }
+  
+  .calendar-day {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-info {
+    padding: 1rem;
+  }
+  
+  .contact-item {
+    gap: 0.8rem;
+  }
+  
+  .contact-icon {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .contact-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .social-links-horizontal a {
+    width: 40px;
+    height: 40px;
+  }
+}
